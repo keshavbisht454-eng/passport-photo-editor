@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "apis": [
+    {
+      "identifier": "picsartfordevelopers",
+      "source": "https://apidocs.picsart.io/picsart-image-tools-api.yaml",
+      "integrity": "sha512-LlgHFBU+uhPgrpSkuIsCLi5oVmiDY+OXZizWxlU04QrEldccT1HxSFQUheHZaNZLQLIFtw/YxFM1aFZ0jcCl7A==",
+      "installerVersion": "6.1.3"
+    }
+  ]
+}
