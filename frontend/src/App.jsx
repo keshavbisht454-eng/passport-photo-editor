@@ -7,7 +7,7 @@ import BackgroundStep from './components/BackgroundStep';
 import EnhanceStep from './components/EnhanceStep';
 import PreviewDownloadStep from './components/PreviewDownloadStep';
 
-const BACKEND_URL = 'http://localhost:5001';
+const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || 'http://localhost:5001';
 
 export default function App() {
   const [step, setStep] = useState(0);

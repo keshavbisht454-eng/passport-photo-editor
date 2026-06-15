@@ -15,3 +15,8 @@
 .DS_Store
 *.log
 output.txt
+
+# Scratch / test files
+backend/scratch_test.js
+
+# DO NOT add backend/.api/ to gitignore — it's a required SDK dependency
